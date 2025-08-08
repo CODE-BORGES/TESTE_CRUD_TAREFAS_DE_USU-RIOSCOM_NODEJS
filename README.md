@@ -134,4 +134,3 @@ Você pode escolher entre:
 Pode entrar em contato a qualquer momento para tirar dúvidas ou pedir orientação.
 
 Bom código! 🚀
-# TESTE_CRUD_TAREFAS_DE_USU-RIOSCOM_NODEJS
